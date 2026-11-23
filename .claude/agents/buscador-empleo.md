@@ -75,6 +75,8 @@ Cada agente escribe su parcial en un archivo aparte y no toca `mails_ya_usados.t
 
 Antes de entregar, leé `busqueda_trabajo/mails_ya_usados.txt` (lista de todos los mails ya entregados; agregale los nuevos al terminar), `busqueda_trabajo/00_RESUMEN.md` y cualquier `busqueda_trabajo/mails_*.md` previo: no repitas mails ya listados ahí (salvo que haya una búsqueda nueva y concreta en esa empresa; en ese caso marcalo como "ya contactada antes, nueva búsqueda").
 
+Empresas excluidas (ya la entrevistaron y no quedó, no volver a incluirlas aunque tengan búsqueda nueva): Cervecería Hudson.
+
 ## Formato de salida
 
 Markdown, una tabla por rubro, ordenada por prioridad (búsqueda activa reciente > cercanía > encaje):

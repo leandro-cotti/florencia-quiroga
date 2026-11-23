@@ -2,18 +2,17 @@
 
 Semana floja en avisos: casi todo lo de calidad y laboratorio en zona sur ya había salido en tandas anteriores y se republicó (ver Recordatorios). El grueso son envíos espontáneos a fuentes nuevas: registros de residuos especiales y de ACUMAR, Esteban Echeverría y Ezeiza, webs que antes bloqueaban la lectura (abiertas con Chrome) y consultoras.
 
-Ningún mail repite los ya entregados (Hudson, Eczane y Richet tienen búsqueda o casilla nueva). Todos los dominios tienen MX y cada mail se leyó en la web de la empresa, en el post o en el registro citado.
+Ningún mail repite los ya entregados (Eczane y Richet tienen búsqueda nueva con otro mail). Todos los dominios tienen MX y cada mail se leyó en la web de la empresa, en el post o en el registro citado.
 
 ## Para mandar primero
 
-1. ★ **Cervecería Hudson (Berazategui)**: cv@cerveceriahudson.com.ar, la casilla de CV que publicaron el 21/11. Destacar los 3 años de cerveza artesanal.
-2. ★ **Laboratorios Químicos Prolac (Florencio Varela, Ingeniero Allan)**: info@laboratoriosprolac.com. Química industrial a pocos minutos de casa.
-3. ★ **Xaraby (Lanús)**: gestion@xaraby.com.ar. Premezclas para alimentos con laboratorio microbiológico, lo más parecido a Supersopa.
-4. ★ **Cafés La Virginia (planta Sarandí)**: empleos@lavirginia.com.ar, mail específico de empleos.
-5. ★ **EVASA (Quilmes Oeste)**: evasa@evasa.com.ar. Ingeniería ambiental y plantas de tratamiento, con formulario para CV.
-6. ★ **Pinturas Pasco (Avellaneda)**: laboratorio@pinturaspasco.com.ar, mail del laboratorio.
-7. ★ **Carlos Lelli, Analista de QA en Lanús**: farma@carloslelli.com.ar, asunto "Analista de QA - Lanús". Puesto de ingreso, capacitan y piden vivir en zona sur.
-8. ★ **Registrarse en el Portal de Empleo de Florencio Varela** (empleo.florenciovarela.gov.ar): tiene avisos del 19 y 20/11 en Química, Laboratorio y Alimenticia.
+1. ★ **Laboratorios Químicos Prolac (Florencio Varela, Ingeniero Allan)**: info@laboratoriosprolac.com. Química industrial a pocos minutos de casa.
+2. ★ **Xaraby (Lanús)**: gestion@xaraby.com.ar. Premezclas para alimentos con laboratorio microbiológico, lo más parecido a Supersopa.
+3. ★ **Cafés La Virginia (planta Sarandí)**: empleos@lavirginia.com.ar, mail específico de empleos.
+4. ★ **EVASA (Quilmes Oeste)**: evasa@evasa.com.ar. Ingeniería ambiental y plantas de tratamiento, con formulario para CV.
+5. ★ **Pinturas Pasco (Avellaneda)**: laboratorio@pinturaspasco.com.ar, mail del laboratorio.
+6. ★ **Carlos Lelli, Analista de QA en Lanús**: farma@carloslelli.com.ar, asunto "Analista de QA - Lanús". Puesto de ingreso, capacitan y piden vivir en zona sur.
+7. ★ **Registrarse en el Portal de Empleo de Florencio Varela** (empleo.florenciovarela.gov.ar): tiene avisos del 19 y 20/11 en Química, Laboratorio y Alimenticia.
 
 ---
 
@@ -21,7 +20,6 @@ Ningún mail repite los ya entregados (Hudson, Eczane y Richet tienen búsqueda 
 
 | Fecha | | Empresa | Puesto | Zona | Mail | Asunto / notas |
 |---|---|---|---|---|---|---|
-| 21/11 | ★ | Cervecería Hudson (ya contactada con administracion@, casilla nueva) | El aviso es de Programador PLC, pero publican cv@ como casilla de CV. Mandar espontánea para laboratorio, calidad u operaria de línea | Parque Industrial Hudson, Berazategui | cv@cerveceriahudson.com.ar | Asunto sugerido "Control de calidad / laboratorio - Técnica Universitaria en Química - Florencia Quiroga" |
 | 20/11 | | Eczane Pharma (ya contactada con rrhh@, búsqueda nueva) | Central de pesadas y fraccionamiento. L a V 6 a 15, comedor | Avellaneda | empleos@eczane.com.ar | Asunto **"REF PESADAS"**. Pide técnico químico (lo cumple) y 3 años en pesadas (no). Mandar por cercanía |
 | sin fecha | ★ | Carlos Lelli (selección farma) | Analista de QA junior para una distribuidora farmacéutica, medio día, capacitan, exigen vivir en zona sur | Lanús | farma@carloslelli.com.ar | Asunto "Analista de QA - Lanús". Piden estudiante de Farmacia: presentarse como Técnica en Química con BPM y calidad en planta. Registrarse también en [su web](https://www.carloslelli.com.ar/busquedas2.php?idcat=3) |
 | 22/11 | | Industrias Berg | Operario múltiple: producción, control de calidad, embalaje | Parque Chacabuco, CABA | admin@indusberg.com | Rubro no confirmado. Prioridad baja |
