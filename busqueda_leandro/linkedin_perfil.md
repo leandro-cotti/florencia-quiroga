@@ -1,6 +1,6 @@
 # LinkedIn de Leandro: auditoría y propuesta
 
-Fecha: 2026-12-07. Perfil: https://www.linkedin.com/in/leandro-cotti/ (leído con su sesión, solo lectura). Nada de esto está aplicado: la Fase 4 espera el OK de Leandro.
+Fecha: 2026-12-07. Perfil: https://www.linkedin.com/in/leandro-cotti/ (leído con su sesión, solo lectura). Leandro aprobó la propuesta el 2026-12-07 con las respuestas de la sección "Confirmado por Leandro". El estado de aplicación está al final.
 
 Coherencia: los textos siguen la bio de Strider (Full-stack, Back-end, AI Engineer; FactoryFix, Vana, Niztech, WooF, Orca).
 
@@ -35,7 +35,7 @@ Coherencia: los textos siguen la bio de Strider (Full-stack, Back-end, AI Engine
 6. **Descripciones en todos los puestos** (Vana, FactoryFix, GlobalLogic no tienen) y pasar las existentes a inglés.
 7. **Limpiar y reordenar skills**: sacar las que no son su perfil (Freshworks CRM, Haskell, PHP, Ruby, Java, CA Boxi, JasperReports, Atención al cliente...), unificar duplicados y sumar las que faltan (Claude Code, AI Agents, LLM, Express, Tailwind, Turborepo, Vercel, Amazon SES, EventBridge, Mercado Pago...). Fijar arriba TypeScript, Node.js, React, Next.js, AWS.
 8. **Featured + contacto**: link a woofapp.com.ar y a GitHub en Destacados y en Información de contacto (hoy no hay ningún sitio web).
-9. **Completar Educación e Idiomas** (hoy vacías): EEST N°5 de Lanús; Spanish (Native), English (Professional working / Full professional, a confirmar).
+9. **Completar Educación e Idiomas** (hoy vacías): EEST N°5 de Lanús; Spanish (Native), English (Full professional proficiency, C1).
 10. **Ubicación Quilmes** y **2 a 4 publicaciones** sobre trabajo real (sección 4), más 2 recomendaciones nuevas (la última es de 2023).
 
 ---
@@ -56,9 +56,9 @@ Métricas del panel (solo las ve Leandro): 43 visualizaciones del perfil, 9 apar
 | Top skills del About | Node.js, React.js, Nextjs, MongoDB, TypeScript | TypeScript, Node.js, React.js, Next.js, AWS |
 | Open to Work | No configurado | 3.9 |
 | Destacados | No hay | 3.6 |
-| Información de contacto | Sin sitio web | Agregar woofapp.com.ar (Portfolio) y github.com/leandro-cotti |
+| Información de contacto | Sin sitio web | Agregar woofapp.com.ar (Portfolio). GitHub no |
 | URL | linkedin.com/in/leandro-cotti | Está bien, no tocar |
-| Niztech | "Desarrollador Fullstack", descripción en español con EC2 y RDS | 3.3: inglés, logros del CV. **Confirmar EC2/RDS** y si se puede nombrar a Banco Comafi |
+| Niztech | "Desarrollador Fullstack", descripción en español con EC2 y RDS | 3.3: inglés, logros del CV. Sin nombrar al banco; EC2 y RDS sí |
 | Freelance (ago 2025 - hoy) | "Fullstack Developer & UX/UI Designer Freelance", sin descripción, 15 skills | Reemplazar por WooF (jun 2025 - hoy) |
 | WooF | No está | 3.3 |
 | Vana | Sin descripción, ubicación Guatemala, remoto | 3.3 |
@@ -69,7 +69,7 @@ Métricas del panel (solo las ve Leandro): 43 visualizaciones del perfil, 9 apar
 | Itaú Argentina | Becario en Tecnología, ene-jun 2019 | Dejarlo, traducido (3.3) |
 | Skills | ~83, con ruido y duplicados (Nextjs / Next.js, Javascript / JavaScript, JIRA / Atlassian Jira, AWS dos veces). Aprobó la evaluación de AWS | 3.7 |
 | Educación | Vacía | EEST N°5 de Lanús "John F. Kennedy", Technical Degree in Information Technology, 2012-2018 |
-| Idiomas | Vacía | Spanish (Native or bilingual), English (a confirmar el nivel) |
+| Idiomas | Vacía | Spanish (Native or bilingual), English (Full professional proficiency, C1) |
 | Certificaciones / Proyectos | Vacías | Proyectos: 3.5 |
 | Recomendaciones | 4 recibidas (3 de sep 2023, 1 de jun 2021), una de un supervisor directo | Pedir 2 nuevas (sección 4) |
 | Actividad | 1 post en 9 meses | 2 a 4 posts (sección 4) |
@@ -92,26 +92,26 @@ Versión en español para el perfil secundario (163/220):
 Senior Full-Stack Engineer, foco en backend | TypeScript, Node.js, React, Next.js, AWS | Desarrollo AI-first con agentes de Claude Code | Remoto, horario de EE.UU.
 ```
 
-"Senior" en el titular: para confirmar con Leandro (7 años lo sostienen; los cargos de los puestos quedan como fueron).
+"Senior" en el titular: confirmado por Leandro.
 
-### 3.2 About (2092/2.600)
+### 3.2 About (2223/2.600)
 
 ```
 Full-stack engineer with 7 years of experience, strongest on the backend: TypeScript, Node.js, React/Next.js and AWS. Open to remote roles with US and European companies (contractor or EOR), working US hours from Argentina.
 
 What I've done:
-- Worked remotely for a US company (FactoryFix, HR tech): React/Node features, an OpenAI integration, automated customer onboarding and rewritten database queries for performance.
-- Built event-driven services on AWS Lambda with Domain-Driven Design at Vana, a digital lending fintech.
-- Currently build Next.js, Node.js and AWS features for a bank's internal platform at Niztech: a notifications inbox and a UI component library used by several teams.
+- Worked remotely for a US company (FactoryFix, HR tech): React, Nuxt and Node.js features, an OpenAI integration, automated customer onboarding and rewritten MySQL queries for performance.
+- Built event-driven backend services at Vana, a digital lending fintech from Guatemala: AWS Lambda, EventBridge, API Gateway, DynamoDB and IAM, with Domain-Driven Design.
+- Currently build Next.js, Node.js and AWS features for an Argentine bank's internal platform at Niztech: a notifications inbox and a UI component library used by several teams.
 - Earlier: a multi-tenant, multi-channel chatbot backend (Node.js, TypeScript, MongoDB, Postgres, Redis) and an Alexa for Business app on AWS Lambda.
 
 WooF (woofapp.com.ar): I co-founded it and took it from Figma designs to production on my own, 2,500+ commits. A marketplace with real payments (Mercado Pago, Getnet), refunds, automatic invoicing through Argentina's tax authority (ARCA), a React Native app, real-time chat, inbound email replies over AWS SES and around 2,300 localized landing pages in 3 languages. I also built its contact-leak filter for the chat, tested against a suite of 236 cases and replayed over 5,714 real messages before shipping.
 
 How I work: AI-first, every day. My workflow runs on Orca: a coordinator splits work into tickets and dispatches Claude Code agents in parallel, each on its own git worktree, and every change goes through auditor agents (security, payments, UI) before I review and merge it. I measure what it costs too: token usage per session, context size, and the process rules that came out of each failure.
 
-Stack: TypeScript, Node.js, Express, NestJS, React, Next.js, React Native, Expo, AWS (Lambda, API Gateway, EventBridge, DynamoDB, SES, SNS, S3, CloudFormation), MongoDB, PostgreSQL, Redis, Socket.io, Pusher, Turborepo, Vercel, Docker, Claude Code, OpenAI API.
+Stack: TypeScript, Node.js, Express, NestJS, React, Next.js, React Native, Expo, AWS (Lambda, API Gateway, EventBridge, DynamoDB, IAM, SES, SNS, S3, EC2, RDS, CloudFormation), MongoDB, PostgreSQL, MySQL, Redis, Socket.io, Pusher, Turborepo, Vercel, Docker, Claude Code, OpenAI API.
 
-Spanish (native), English (advanced). Based in Buenos Aires, Argentina (GMT-3).
+Spanish (native), English (C1, full professional). Based in Quilmes, Buenos Aires, Argentina (GMT-3).
 ```
 
 Top skills del About (5): TypeScript, Node.js, React.js, Next.js, Amazon Web Services (AWS).
@@ -120,16 +120,16 @@ Top skills del About (5): TypeScript, Node.js, React.js, Next.js, Amazon Web Ser
 
 Cada descripción tiene límite de 2.000. "Skills" = las que se asocian a ese puesto (las primeras se ven en el perfil).
 
-**Full-Stack Developer · Niztech** · Full-time · Feb 2026 - Present · Remote (304/2.000)
+**Full-Stack Developer · Niztech** · Full-time · Feb 2026 - Present · Remote (325/2.000)
 
 ```
-Full-stack work on the internal platform of a bank (Banco Comafi), with Next.js, Node.js and AWS.
+Full-stack work on the internal platform of an Argentine bank, with Next.js, Node.js and AWS (EC2, RDS, among others).
 - Built the notifications inbox for the platform users.
 - Built a UI component library in React that several teams inside the platform use.
 - Frontend and backend features in TypeScript across the platform.
 ```
 Skills: Next.js, Node.js, TypeScript, AWS, React.js, Design Systems.
-Para confirmar: nombrar o no a Banco Comafi (la bio de Strider dice "a bank's internal platform"); si querés conservar EC2, RDS y API Gateway del texto actual, agregalos solo si los usás.
+Confirmado: no nombrar al banco; EC2 y RDS los usó, se pueden mencionar.
 
 **Co-founder & Full-Stack Engineer · WooF** · Self-employed · Jun 2025 - Present · Remote (1449/2.000)
 
@@ -147,28 +147,29 @@ AI-first process: the development workflow runs on Orca. A coordinator splits wo
 Skills: TypeScript, Next.js, Node.js, React Native, MongoDB, AWS, Claude Code, AI Agents, Payment Integration, Turborepo.
 (Verificado: 2.564 commits de Leandro en Woof-WebApp al 2026-12-07; 25 subagentes en `.claude/agents`; suite del filtro y replay en `busqueda_leandro/respuestas/resend-trust-safety.md`.)
 
-**Backend Software Engineer · Vana** · Full-time · May 2024 - May 2025 · Guatemala, Remote (375/2.000)
+**Backend Software Engineer · Vana** · Full-time · May 2024 - May 2025 · Guatemala, Remote (442/2.000)
 
 ```
-Backend engineer at Vana, a digital lending fintech from Guatemala.
-- Developed and maintained backend services on AWS Lambda in TypeScript, following Domain-Driven Design and an event-driven architecture.
+Backend engineer at Vana (vana.gt), a digital lending fintech from Guatemala.
+- Developed and maintained serverless backend services in TypeScript on AWS: Lambda, EventBridge, API Gateway, DynamoDB and IAM.
+- Followed Domain-Driven Design and an event-driven architecture.
 - Reviewed pull requests for code quality, performance and consistency with the team's practices.
 - Worked in Scrum: daily stand-ups, sprint planning and retrospectives.
 ```
-Skills: AWS Lambda, TypeScript, Node.js, Domain-Driven Design (DDD), Event-Driven Architecture, Serverless Architecture, Amazon DynamoDB, Amazon EventBridge.
-Para confirmar: qué servicios de AWS usaba en Vana (DynamoDB, EventBridge, SQS, SNS). Hoy tiene asociados "Puerta de enlace API, Git y 15 más".
+Skills: AWS Lambda, TypeScript, Node.js, Domain-Driven Design (DDD), Event-Driven Architecture, Serverless Architecture, Amazon DynamoDB, Amazon EventBridge, Amazon API Gateway.
+Confirmado: Lambda, EventBridge, API Gateway, IAM y DynamoDB.
 
-**Full Stack Developer · FactoryFix** · Full-time · Sep 2022 - Sep 2023 · Chicago, Illinois, United States (Remote) (445/2.000)
+**Full Stack Developer · FactoryFix** · Full-time · Sep 2022 - Sep 2023 · Chicago, Illinois, United States (Remote) (469/2.000)
 
 ```
-Remote full-stack engineer for FactoryFix, a US HR tech company (hiring platform for manufacturing), with React and Node.js.
+Remote full-stack engineer for FactoryFix, a US HR tech company (hiring platform for manufacturing), with React, Nuxt, Node.js, MySQL and Firestore.
 - Integrated the OpenAI API into the product to improve the user experience.
 - Automated the onboarding process for new customers, end to end.
 - Improved application performance by rewriting database queries and changing how and when they ran.
 - Shipped end-to-end features in short cycles with the Shape Up methodology.
 ```
-Skills: React.js, Node.js, TypeScript, OpenAI API, PostgreSQL, Shape Up.
-Para confirmar: la base de datos de FactoryFix (Postgres o MongoDB) y si el frontend era React, Nuxt o ambos (hoy tiene Nuxt.js asociado).
+Skills: React.js, Nuxt.js, Node.js, TypeScript, OpenAI API, MySQL, Firebase, Shape Up.
+Confirmado: React y Nuxt; MySQL y Firestore.
 
 **Software Engineer · GlobalLogic** · Full-time · Jul 2021 - Sep 2022 · Remote (277/2.000)
 
@@ -180,10 +181,10 @@ Para confirmar: la base de datos de FactoryFix (Postgres o MongoDB) y si el fron
 ```
 Skills: TypeScript, Node.js, AWS Lambda, Alexa for Business, React.js, Jasmine.
 
-**Backend Developer · Widergy** · Full-time · Aug 2020 - Jul 2021 (o Jul 2019, a confirmar) (449/2.000)
+**Backend Developer · Widergy** · Full-time · Jul 2019 - Jul 2021 (un solo puesto: borrar "Infrastructure Analyst") (423/2.000)
 
 ```
-Backend for a multi-tenant chatbot used by utility companies, in Node.js with TypeScript, MongoDB, PostgreSQL and Redis.
+Backend for a multi-tenant chatbot, in Node.js with TypeScript, MongoDB, PostgreSQL and Redis.
 - Planned and maintained the backend.
 - Made the chatbot multi-channel and added real-time communication between users and customer support agents.
 - Documented the REST APIs with Apiary; unit tests with Mocha and Chai.
@@ -191,7 +192,7 @@ Backend for a multi-tenant chatbot used by utility companies, in Node.js with Ty
 - Scrum and Kanban with Jira.
 ```
 Skills: Node.js, TypeScript, MongoDB, PostgreSQL, Redis, REST APIs, Elastic Stack (ELK).
-Para confirmar: que el chatbot era para empresas de servicios públicos (Widergy hace plataformas para utilities). Si "Infrastructure Analyst" fue real, dejarlo con una línea propia en inglés, sin el texto del aviso.
+Confirmado: un solo puesto, jul 2019 a jul 2021. Se sacó "used by utility companies" porque no está confirmado.
 
 **Technology Intern · Itaú Argentina** · Jan 2019 - Jun 2019
 
@@ -206,7 +207,7 @@ Para confirmar: que el chatbot era para empresas de servicios públicos (Widergy
 
 ### 3.5 Proyectos
 
-**AI-first development workflow (Orca + Claude Code)** · asociado a WooF · Oct 2025 - Present (fecha a confirmar) (810/2.000)
+**AI-first development workflow (Orca + Claude Code)** · asociado a WooF · Jun 2026 - Present (primer commit de subagentes en Woof-WebApp: 2026-06-18) (810/2.000)
 
 ```
 The development process behind WooF, built around Orca and Claude Code.
@@ -217,7 +218,7 @@ The development process behind WooF, built around Orca and Claude Code.
 ```
 (Fuentes: `Woof-WebApp/docs/tecnico/orquestacion.md` y `consumo-de-tokens.md`.)
 
-**MesaDigital** · Jun 2024 - Oct 2024 (232/2.000)
+**MesaDigital** (proyecto, confirmado: intento de emprendimiento) · Jun 2024 - Oct 2024 (232/2.000)
 
 ```
 QR ordering system for bars and restaurants, built from scratch: customers scan the code on their table, order from their phone and pay.
@@ -228,8 +229,8 @@ QR ordering system for bars and restaurants, built from scratch: customers scan 
 ### 3.6 Destacados (Featured)
 
 1. Link: https://woofapp.com.ar. Título: "WooF: pet sitting marketplace I co-founded and built". Descripción: "Next.js, React Native, Mercado Pago and Getnet payments, ARCA invoicing, real-time chat. 2,500+ commits."
-2. Link: https://github.com/leandro-cotti (revisar antes que tenga algo público que mostrar; si está vacío, no destacarlo).
-3. El primer post de la sección 4 (el flujo con Orca), cuando esté publicado.
+2. GitHub: no (confirmado, no tiene repos para destacar).
+3. Un post propio, si Leandro decide publicar alguno (este agente no publica).
 
 ### 3.7 Skills (lista ordenada, 68)
 
@@ -304,7 +305,7 @@ Fijar en "Top skills": TypeScript, Node.js, React.js, Next.js, Amazon Web Servic
 67. Search Engine Optimization (SEO)
 68. Internationalization (i18n)
 
-**Borrar**: Freshworks CRM, Haskell, PHP, Ruby, Ruby on Rails, Java, C++, CA Boxi, JasperReports, Game maker, Servicio de atención al cliente, Planificación de negocios, Integración, JSON, Documentación, HTML (queda HTML5), jQuery, AngularJS (queda Angular). **Unificar** duplicados: Nextjs → Next.js, Javascript → JavaScript, JIRA → Jira, "Amazon Web Services" → Amazon Web Services (AWS), Node → Node.js. Mantener las que tenga validadas por compañeros si están en la lista. Python, Google Cloud, Firebase, GraphQL, Apollo, Redux, Jest, Nuxt.js, MySQL: dejarlas solo si las usó de verdad (a confirmar).
+**Borrar**: Freshworks CRM, Haskell, PHP, Ruby, Ruby on Rails, Java, C++, CA Boxi, JasperReports, Game maker, Servicio de atención al cliente, Planificación de negocios, Integración, JSON, Documentación, HTML (queda HTML5), jQuery, AngularJS (queda Angular). **Unificar** duplicados: Nextjs → Next.js, Javascript → JavaScript, JIRA → Jira, "Amazon Web Services" → Amazon Web Services (AWS), Node → Node.js. Mantener las que tenga validadas por compañeros si están en la lista. Nuxt.js, MySQL y Firebase (Firestore): confirmadas por FactoryFix, se quedan. Python, Google Cloud, GraphQL, Apollo, Redux, Jest: dejarlas solo si las usó de verdad (a confirmar).
 
 ### 3.8 Ubicación y URL
 
@@ -317,7 +318,7 @@ Fijar en "Top skills": TypeScript, Node.js, React.js, Next.js, Amazon Web Servic
 - Job titles (la UI deja cargar hasta 5): Senior Full Stack Engineer, Senior Backend Engineer, Full Stack Engineer, Software Engineer, AI Engineer.
 - Location types: **Remote** (solo remoto).
 - Locations (remote): Argentina, Latin America, United States. (Agregar EE.UU. como ubicación remota es práctica común para aparecer en búsquedas de "open to remote"; no es oficial.)
-- Start date: "Immediately, I'm actively applying" o "Flexible", a confirmar (hoy trabaja en Niztech).
+- Start date: disponible en 2 semanas (confirmado). En la UI: "Immediately, I'm actively applying" si no hay opción de fecha.
 - Employment types: Full-time, Contract.
 
 ---
@@ -339,14 +340,42 @@ Recomendaciones a pedir (por rol, nombres los elige Leandro):
 
 ---
 
-## Para confirmar con Leandro
+## Confirmado por Leandro (2026-12-07)
 
-1. "Senior" en el titular.
-2. Widergy: ¿Infrastructure Analyst jul 2019 - ago 2020 fue real, o era Backend Developer desde jul 2019 como dice el CV?
-3. Niztech: nombrar a Banco Comafi o no; EC2/RDS en el texto actual.
-4. Vana: servicios de AWS concretos. FactoryFix: base de datos y si había Nuxt.
-5. Reemplazar el puesto "Freelance" por WooF (o dejar ambos). MesaDigital como proyecto o como experiencia.
-6. Nivel de inglés para la sección Idiomas.
-7. Fecha de inicio para Open to Work.
-8. Si GitHub tiene repos públicos para destacar.
-9. Antes de aplicar: desactivar "Compartir cambios del perfil con tu red" si no quiere avisar cada edición (o dejarlo activo solo para el cambio de titular, que puede servir de anuncio).
+1. "Senior" en el titular: sí.
+2. Niztech: no nombrar a Banco Comafi ("an Argentine bank"). EC2 y RDS: los usó, se pueden mencionar.
+3. Vana (vana.gt, fintech de préstamos digitales de Guatemala): Lambda, EventBridge, API Gateway, IAM y DynamoDB.
+4. FactoryFix: React, Nuxt y Node; MySQL y Firestore.
+5. MesaDigital va como proyecto, no como experiencia.
+6. GitHub: no va en Featured.
+7. Open to Work: solo reclutadores; disponible para empezar en 2 semanas.
+8. "Compartir los cambios del perfil con tu red": apagado en cada formulario antes de guardar.
+9. Widergy: un solo puesto Backend Developer, jul 2019 a jul 2021. El "Freelance" desde ago 2025 es WooF (Co-founder & Full-Stack Engineer, desde jun 2025). Inglés C1 (Full professional proficiency), español nativo. Ubicación Quilmes.
+10. No publicar posts, comentarios ni reacciones (las ideas de la sección 4 quedan para que las use él si quiere).
+
+---
+
+## Estado de aplicación (2026-12-07)
+
+Aplicado y verificado con lectura (con "Compartir actualizaciones del perfil" en No en Ajustes > Visibilidad y "Notificar a tu red" desactivado en cada formulario):
+- Idioma principal del perfil: English (español queda como secundario).
+- Titular en inglés (3.1) y en español (versión secundaria).
+- Ubicación: código postal de Quilmes (B1878). LinkedIn no ofrece "Quilmes" como ciudad: se muestra "Greater Buenos Aires" / "Buenos Aires y alrededores".
+- About en inglés (3.2), texto exacto. Aptitudes del About: Node.js, React.js, Nextjs, TypeScript (se sacó MongoDB).
+- Experiencia: Niztech (cargo Full-Stack Developer + descripción), WooF (reemplaza al "Freelance": Co-founder & Full-Stack Engineer, vinculado a la página de empresa WooF! que administra Leandro, desde jun 2025, sin la aptitud Freshworks CRM), Vana, FactoryFix (cargo Full Stack Developer), GlobalLogic, Widergy (Backend Developer jul 2019 a jul 2021), Itaú (Technology Intern). "Infrastructure Analyst" en Widergy: eliminado.
+- Educación: EEST N°5 de Lanús "John F. Kennedy", Technical Degree in Information Technology, 2012-2018.
+- Idiomas: Español (nativo o bilingüe), Inglés (competencia profesional completa).
+- Proyectos: "AI-first development workflow (Orca + Claude Code)" (jun 2026 - actualidad, asociado a WooF!) y "MesaDigital" (jun-oct 2024).
+- Información de contacto: sitio web https://woofapp.com.ar (Portfolio/Cartera).
+- Open to Work: solo técnicos de selección (sin marco verde); cargos Ingeniero de software (Software Engineer), Desarrollador de back-end (Back End Developer), Programador full stack (Full Stack Developer), Ingeniero de Inteligencia Artificial (AI Engineer); solo remoto; ubicaciones Estados Unidos, Argentina, América Latina; inicio "De forma inmediata" (no hay opción de "2 semanas"); jornada completa y contrato. La taxonomía de cargos no tiene "Senior Full Stack Engineer" ni "Senior Backend Engineer". Se rechazó el cambio de ajustes de notificaciones que ofrece al final.
+- Aptitudes: eliminadas Freshworks CRM, Haskell, PHP, Ruby, Ruby on Rails, Java, C++, CA Boxi, JasperReports, Game maker, Servicio de atención al cliente, Planificación de negocios, Integración, JSON, Documentación, HTML, JQuery, AngularJS y los duplicados sin validaciones JIRA y "Node". Agregadas (vinculadas solo a experiencias verificadas): Amazon EventBridge (Vana), Amazon SES (WooF), Claude Code (WooF y proyecto Orca), Modelos de lenguaje de gran tamaño (LLM), Turborepo y Mercado Pago (WooF y MesaDigital), y quizá OpenAI API / Agentes de IA (la tanda se cortó por tiempo: revisar). El perfil muestra 70 aptitudes.
+
+Pendiente y por qué:
+- **Idiomas: hay una segunda entrada "Inglés · Competencia básica · Score de Duolingo 30 · Dec 2026"** que no cargó este agente (se agregó desde otra pestaña mientras corría, junto con una pestaña de Duolingo). Es pública y contradice el C1: Leandro tiene que decidir si la borra.
+- Destacados (woofapp.com.ar): no se pudo. El gestor de contraseñas pisó el campo del link con el email de Leandro; se descartó sin guardar. Agregarlo a mano: Añadir sección > Destacados > Añadir un enlace.
+- AWS en las 5 aptitudes del About (en lugar de MongoDB, que ya se sacó): el campo de búsqueda abre el gestor de contraseñas y bloquea las herramientas. Hoy quedan 4: Node.js, React.js, Nextjs, TypeScript. Agregar a mano "Amazon Web Services (AWS)".
+- Aptitudes sin agregar: Vercel, Express.js, Tailwind CSS, Expo, Pusher, AWS IAM, Prompt Engineering y el resto de la lista 3.7. La página de aptitudes dejó de cargar tras muchas ediciones seguidas (probable límite de LinkedIn); reintentar otro día.
+- Duplicados con validaciones que quedaron: "Javascript" (2 validaciones) junto a "JavaScript", "Amazon Web Services" (1 validación) junto a "Amazon Web Services (AWS)", y "Nextjs" junto a "Next.js" (Nextjs está en las aptitudes del About). Decide Leandro.
+- Open to Work: no existe "Senior Full Stack Engineer" ni "Senior Backend Engineer" en la taxonomía de cargos; la fecha de inicio es binaria (se eligió "De forma inmediata").
+- Perfil en español (secundario): el titular está actualizado, pero los cargos de las experiencias en español conservan los títulos viejos ("Desarrollador Fullstack en NIZTECH", "Fullstack Developer & UX/UI Designer Freelance en WooF!"). Un reclutador con LinkedIn en inglés ve la versión en inglés, que está completa.
+- Recomendaciones y publicaciones: no se tocaron (por pedido).
