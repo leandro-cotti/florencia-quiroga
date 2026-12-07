@@ -120,16 +120,17 @@ Top skills del About (5): TypeScript, Node.js, React.js, Next.js, Amazon Web Ser
 
 Cada descripción tiene límite de 2.000. "Skills" = las que se asocian a ese puesto (las primeras se ven en el perfil).
 
-**Full-Stack Developer · Niztech** · Full-time · Feb 2026 - Present · Remote (325/2.000)
+**Full-Stack Developer · Niztech** · Full-time · Feb 2026 - Present · Remote (530/2.000)
 
 ```
-Full-stack work on the internal platform of an Argentine bank, with Next.js, Node.js and AWS (EC2, RDS, among others).
-- Built the notifications inbox for the platform users.
-- Built a UI component library in React that several teams inside the platform use.
-- Frontend and backend features in TypeScript across the platform.
+Full stack developer on an internal platform for an Argentine bank, with Next.js, Node.js and AWS.
+- Develop frontend and backend features across the platform's micro-frontends and serverless services (AWS Lambda, API Gateway, DynamoDB, S3), with infrastructure as code in AWS CDK and CloudFormation.
+- Built a notifications inbox for the platform's users.
+- Built a UI component library used by multiple teams within the platform.
+- Work with EC2, RDS, Docker and CI/CD pipelines in GitHub Actions, and take part in code reviews.
 ```
-Skills: Next.js, Node.js, TypeScript, AWS, React.js, Design Systems.
-Confirmado: no nombrar al banco; EC2 y RDS los usó, se pueden mencionar.
+Skills (aplicadas): AWS Lambda, Next.js, Amazon DynamoDB, Node.js, AWS CDK, Amazon S3, Puerta de enlace API (API Gateway), AWS CloudFormation, Amazon EC2, Amazon RDS, Docker. Sin Amazon SQS (no lo usó) ni GitLab (no lo usó).
+Confirmado: no nombrar al banco (Banco Comafi); datos verificados en su código y confirmados por Leandro.
 
 **Co-founder & Full-Stack Engineer · WooF** · Self-employed · Jun 2025 - Present · Remote (1449/2.000)
 
@@ -347,13 +348,14 @@ Stack: TypeScript, Node.js, Express, NestJS, React, Next.js, React Native, Expo,
 Español (nativo), inglés (C1, competencia profesional completa). Vivo en Quilmes, Buenos Aires, Argentina (GMT-3).
 ```
 
-**Desarrollador Full-Stack · Niztech** (378/2.000)
+**Desarrollador Full-Stack · Niztech** (591/2.000)
 
 ```
-Trabajo full-stack en la plataforma interna de un banco argentino, con Next.js, Node.js y AWS (EC2, RDS, entre otros).
-- Desarrollé la bandeja de notificaciones para los usuarios de la plataforma.
-- Desarrollé una librería de componentes de UI en React que usan varios equipos dentro de la plataforma.
-- Funcionalidades de frontend y backend en TypeScript en toda la plataforma.
+Desarrollador full stack en una plataforma interna de un banco argentino, con Next.js, Node.js y AWS.
+- Desarrollo funcionalidades de frontend y backend en los micro-frontends y servicios serverless de la plataforma (AWS Lambda, API Gateway, DynamoDB, S3), con infraestructura como código en AWS CDK y CloudFormation.
+- Construí una bandeja de notificaciones para los usuarios de la plataforma.
+- Construí una biblioteca de componentes de UI que usan varios equipos de la plataforma.
+- Trabajo con EC2, RDS, Docker y pipelines de CI/CD en GitHub Actions, y participo en revisiones de código.
 ```
 
 **Cofundador e Ingeniero Full-Stack · WooF** (1561/2.000)
@@ -515,7 +517,7 @@ Pendiente y por qué:
 - **Proyectos en castellano**: LinkedIn no permite traducir proyectos al perfil secundario (el formulario de proyecto no tiene pestaña Spanish y la URL con `language=es` da "Esta página no existe"). Los proyectos se ven en inglés en ambos perfiles. Los textos en castellano quedan en 3.10 por si LinkedIn lo habilita.
 - **Idiomas**: la entrada "Inglés · Competencia básica profesional · Score de Duolingo" sigue (ahora muestra 128) y aparece primero en el resumen de Idiomas. No se tocó, por pedido: decide Leandro.
 - **Duplicados con validaciones** ("Javascript", "Amazon Web Services", "Nextjs"): no se tocaron, por pedido. "Nextjs" sigue en las aptitudes del About.
-- **Aptitudes de Niztech**: el puesto muestra "AWS Lambda, Amazon SQS y 3 más", cargadas antes de esta propuesta. Leandro confirmó EC2 y RDS, no Lambda ni SQS: confirmar con Leandro si las usó ahí.
+- **Aptitudes de Niztech**: el puesto muestra "AWS Lambda, Amazon SQS y 3 más", cargadas antes de esta propuesta. Leandro confirmó EC2 y RDS, no Lambda ni SQS: confirmar con Leandro si las usó ahí. Resuelto en la cuarta pasada: Lambda sí, SQS no (quitada).
 - **Express.js**: confirmar con Leandro en qué puesto lo usó para vincularlo.
 - **Agentes de IA / AI Agents**: no aparece en la lista de aptitudes (la primera pasada lo dejó en duda). No estaba en las tareas de esta pasada.
 - Open to Work: sin cambios (ver arriba).
@@ -524,3 +526,7 @@ Pendiente y por qué:
 ### Tercera pasada (2026-12-07, noche)
 
 - Express.js vinculado a Backend Developer en Widergy (jul 2019 a jul 2021), con OK de Leandro. Aptitud de IA agregada como "Agentes inteligentes" (la taxonomía no tiene "AI Agents" ni "Agentes de IA"; al escribir "AI Agents" sugiere solo esa, y las otras opciones son "Agentes de IA con MongoDB", un producto, y "Desarrollo de IA Agentic"), vinculada a WooF! y al proyecto "AI-first development workflow (Orca + Claude Code)". Sin "Seguir esta aptitud" ni oferta de compartir; verificado en /details/skills/. La interfaz sigue en castellano aunque la URL lleve `?locale=en-US`, así que no se pudo ver el nombre en inglés de la aptitud (probablemente "Intelligent Agents").
+
+### Cuarta pasada (2026-12-07, noche)
+
+- Niztech actualizado en inglés (530/2.000) y castellano (591/2.000) con los textos de 3.3 y 3.10 (sin nombrar al banco; sin GitLab, por corrección de Leandro). Aptitudes del puesto: se quitó Amazon SQS; se asociaron las existentes Amazon S3, Puerta de enlace API, AWS CloudFormation, Amazon EC2 y Docker, y se agregaron AWS CDK y Amazon RDS (de la taxonomía). Amazon DynamoDB ya estaba. GitHub Actions no existe en la taxonomía (solo "GitHub"): no se agregó. "Notificar a tu red" desactivado; LinkedIn ofreció compartir tres veces y se eligió Omitir. Verificado en `?locale=en-US` y `?locale=es-ES`: "AWS Lambda, Next.js y 9 aptitudes más".
