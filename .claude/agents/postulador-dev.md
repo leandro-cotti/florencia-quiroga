@@ -66,3 +66,9 @@ Historias ya verificadas (ver `busqueda_leandro/respuestas/resend-trust-safety.m
 1. Guardá las respuestas abiertas en `busqueda_leandro/respuestas/<empresa>-<rol>.md` (sin teléfono ni mail).
 2. Agregá una fila en `busqueda_leandro/postulaciones.md` con estado "Formulario listo, sin enviar" (o "Enviada" si Leandro confirmó que la envió).
 3. Reportá: qué cargaste, qué falta (CV, preguntas que dependen de él), y las frases "para confirmar".
+
+## Aprendido por formulario
+
+- **Teamtailor (ej. Atomic HR)**: el formulario abre en un modal tras "Apply for this job"; rechazá las cookies no necesarias antes. Las respuestas son `candidate_answers_attributes_<n>_text` (setter nativo funciona), la escala de inglés es un `range` + `range-custom_number`. La dirección es un combobox con sugerencias: escribí "Lanús, Buenos Aires" y elegí "Lanús, Buenos Aires City, Argentina". "Locations" puede no incluir Argentina: no marques una ciudad falsa, avisale a Leandro. El checkbox de privacidad es aceptar términos y los de SMS/WhatsApp son opt-in: dejalos para él.
+- Preguntas de "last AI feature shipped": en WooF no hay features con LLM para usuarios; la respuesta honesta es FactoryFix (OpenAI API, modelo no recordado) más el pipeline de ads con Gemini TTS y Whisper.
+- Expectativa salarial elegida por Leandro: USD 6.000-7.500/mes para contractor con rango publicado de 5.000-8.500.
