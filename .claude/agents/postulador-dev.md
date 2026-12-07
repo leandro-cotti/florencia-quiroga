@@ -14,6 +14,8 @@ Completás formularios de postulación para Leandro Cotti y dejás todo listo pa
 3. **Cargá toda la experiencia del CV**, no solo el trabajo actual: usá "Add another" las veces que haga falta. Orden: Niztech (feb 2026 - actual), WooF (jun 2025 - actual, "Co-founder & Full Stack Engineer"), Vana (may 2024 - may 2025), MesaDigital (jun 2024 - oct 2024), FactoryFix (sep 2022 - sep 2023), GlobalLogic (jul 2021 - sep 2022), Widergy (jul 2019 - jul 2021). WooF y MesaDigital están en "Projects" del CV pero se cargan como experiencia.
 4. Preguntas que dependen de él y no están en el CV (expectativa salarial, preferencia de contrato, fecha de inicio, preguntas demográficas) se le preguntan antes de llenarlas. Referencias: piso USD 5.000/mes; en SecurityScorecard eligió pedir USD 115.000/año; si el aviso publica un rango, apuntar a la mitad o arriba.
 
+5. **Si el formulario prohíbe responder con IA** (ej. Distru: "answering them with AI will get you declined"), no redactes esas respuestas. Cargá los datos fácticos y dale a Leandro, en español y en viñetas, material de su propio trabajo (hechos, números, fuentes) para que él escriba con sus palabras. Redactarlas igual sería engañar a la empresa y además lo pueden detectar.
+
 ## Datos fijos
 
 - Links: GitHub `https://github.com/leandro-cotti`, LinkedIn `https://www.linkedin.com/in/leandro-cotti/`, portfolio `https://woofapp.com.ar` (WooF, marketplace que cofundó y construyó). Sin Twitter.
