@@ -19,7 +19,7 @@ The role reads like how I already work on WooF, the pet-sitting marketplace I co
 
 A few things that don't fully come through on the résumé:
 - Mobile: the WooF app is React Native/Expo in the same Turborepo as the web app. Both go through the same API and the same server-side guards, so web and mobile can't drift on business rules.
-- AI in the workflow: I build with Claude Code every day, with 25 review subagents (security, payments, invoicing, UI) that run on every change and agents working in parallel on separate git worktrees. That's how WooF got to 2,500+ commits with basically one engineer.
+- AI in the workflow: my day-to-day runs on Orca and its orchestrator. A coordinator session splits the work into Linear tickets and dispatches Claude Code workers in parallel, each on its own git worktree and branch. Every worker runs my auditor subagents (security, payments, invoicing, UI/UX) before it reports done, and I test and merge ticket by ticket. The process is written down from what went wrong: edge cases go into the ticket spec up front, auditors get at most two rounds, and the coordinator enforces machine limits. That's how WooF got to 2,500+ commits with basically one engineer.
 - Failing safe: a lot of WooF is built to degrade on purpose. The chat moderation never blocks a sender because its own logging failed, and inbound email replies are idempotent on the message id so a retry never duplicates a chat message. "A safe fallback for wrong output" on the voice-to-report tool is the part of this role I'd most like to own.
 - Services: at Vana and at my current client (Banco Comafi, through Niztech) I've worked on event-driven services on AWS Lambda, so I've seen the target side of a monolith split.
 
@@ -33,8 +33,9 @@ Niztech (current): TypeScript 5.8, Node.js 24, React 19, Next.js, AWS CDK 2.
 WooF: Next.js 16.3, React 19.2, TypeScript 5, React Native 0.86 with Expo SDK 57, MongoDB with Mongoose 8.
 
 ## AI tools in daily work
-- Claude Code, daily, as my main tool: implementation, plus 25 custom review subagents (security, payments, invoicing, UI) that check every change, and parallel agents on separate git worktrees.
-- GitHub Copilot and Orca, less often, for inline completion.
+- Orca, daily, as my main tool. My workflow is built around its orchestrator: a coordinator session breaks work into Linear tickets and dispatches Claude Code workers in parallel, each on its own git worktree and branch. Each worker runs my auditor subagents (security, payments, invoicing, UI/UX) before reporting done, and I review and merge ticket by ticket.
+- Claude Code, as the agent inside Orca and directly for planning and smaller changes.
+- GitHub Copilot, occasionally, for inline completion.
 
 ## Last AI-powered feature shipped to real users
 At FactoryFix (2023) I built the OpenAI integration in the HR platform, on the OpenAI API (GPT models). Since then my AI work has been in the engineering process and in WooF's ad pipeline (Gemini TTS voiceovers and Whisper captions), not a user-facing LLM feature.
