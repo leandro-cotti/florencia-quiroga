@@ -520,3 +520,7 @@ Pendiente y por qué:
 - **Agentes de IA / AI Agents**: no aparece en la lista de aptitudes (la primera pasada lo dejó en duda). No estaba en las tareas de esta pasada.
 - Open to Work: sin cambios (ver arriba).
 - Recomendaciones y publicaciones: no se tocaron (por pedido).
+
+### Tercera pasada (2026-12-07, noche)
+
+- Express.js vinculado a Backend Developer en Widergy (jul 2019 a jul 2021), con OK de Leandro. Aptitud de IA agregada como "Agentes inteligentes" (la taxonomía no tiene "AI Agents" ni "Agentes de IA"; al escribir "AI Agents" sugiere solo esa, y las otras opciones son "Agentes de IA con MongoDB", un producto, y "Desarrollo de IA Agentic"), vinculada a WooF! y al proyecto "AI-first development workflow (Orca + Claude Code)". Sin "Seguir esta aptitud" ni oferta de compartir; verificado en /details/skills/. La interfaz sigue en castellano aunque la URL lleve `?locale=en-US`, así que no se pudo ver el nombre en inglés de la aptitud (probablemente "Intelligent Agents").
