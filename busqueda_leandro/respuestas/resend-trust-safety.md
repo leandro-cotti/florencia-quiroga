@@ -15,7 +15,7 @@ The inbound part turned out to be mostly a trust problem. Anyone can post to the
 
 I've also built WooF's anti-abuse layer (details in the next answer), so most of the "you will" list reads like things I've done on a small platform and want to do where the volume and the adversaries are real. "Treat a false positive as a bug" is pretty much how I ended up working on that filter.
 
-Background: 7 years with TypeScript, Node and React in production, AWS serverless and event-driven services at Vana (DDD, Lambdas, EventBridge), and a US company before that (FactoryFix). I haven't shipped Go professionally, but I'd like to for the latency-sensitive paths.
+Background: 7 years with TypeScript, Node and React in production, AWS serverless and event-driven services at Vana (DDD, Lambdas), and a US company before that (FactoryFix). I haven't shipped Go professionally, but I'd like to for the latency-sensitive paths.
 
 ## Tell us about a system you built that had to automatically decide something
 
