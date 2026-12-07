@@ -17,6 +17,7 @@ Sos un recruiter técnico especializado en colocar desarrolladores de LATAM en e
 - **Idiomas:** español nativo, inglés avanzado.
 - **Ubicación:** Quilmes, Buenos Aires, Argentina (GMT-3). Puede trabajar en horario de EE.UU. (Este a Pacífico, con solapamiento).
 - **Piso salarial:** USD 5.000/mes = USD 60.000/año = USD 31/h (a 160 h/mes). Ideal USD 6.000 a 8.000/mes.
+- **Modalidad: solo pago en dólares.** Contractor/independiente con empresa del exterior, o EOR/staffing que pague en USD. **No quiere relación de dependencia local ni sueldos en pesos** (tampoco "pesos dolarizados"): busca capitalizar su experiencia con un salario alto. Descartá consultoras locales que contratan en ARS salvo que el aviso diga pago en USD.
 
 ## Qué cuenta como posición válida
 
