@@ -11,7 +11,7 @@ Estilo de los borradores: el de su mensaje a Marilyn (Niztech). Corto, saludo po
 Ojo antes de escribir:
 - En el panel de mensajes se ven chats ya abiertos con **Ana Lauren**, Lara Vernik, Julieta Maria, Ana Paula Ramirez, María Paula Martínez y Marilyn de Oliveira (no se leyeron). Ana Lauren aparece abajo (micro1): ya hay conversación.
 - Varios recruiters publican **el mismo aviso de Strider** (Senior Full-stack Kafka/NestJS, USD 5.500-8.500). Conviene postularse una sola vez por Strider y escribirle a uno o dos recruiters, no a todos.
-- Hueco honesto: Leandro no tiene Kafka en producción (tiene event-driven en Lambdas con TypeScript en Vana; confirmar con él si usó EventBridge/SNS antes de mencionarlo). Los borradores no dicen que tenga Kafka.
+- Hueco honesto: Leandro no tiene Kafka en producción (tiene event-driven en Vana con Lambda, EventBridge, API Gateway y DynamoDB, confirmado por él). Los borradores no dicen que tenga Kafka.
 
 ---
 

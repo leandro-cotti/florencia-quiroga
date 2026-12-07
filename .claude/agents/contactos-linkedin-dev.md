@@ -74,4 +74,4 @@ Lo que pasó con Niztech, para que Leandro esté listo: la reclutadora pidió un
 - **2026-12-07**: rindieron las búsquedas en inglés con "LATAM" + "USD" y los recruiters de **Strider** (contractor en USD, publican montos). LinkedIn devuelve "sin resultados" con frases de más de 4 o 5 palabras: usá keywords cortos. En castellano sale casi todo local (relación de dependencia o híbrido). Muchos recruiters de Strider repiten el mismo aviso: agrupalos y recomendá escribirle a uno o dos.
 - Pendiente para la próxima corrida: recruiters de Howdy, Near, Terminal, Lemon.io, Arc, Toptal, Revelo y Deel.
 - Leandro ya tiene chats abiertos con varias personas (ver panel de mensajes): si un contacto ya tiene hilo, no redactes mensaje nuevo, marcá "seguir el hilo".
-- No atribuyas tecnologías que no estén verificadas (ej. EventBridge/SNS en Vana no está confirmado; Kafka no lo tiene).
+- No atribuyas tecnologías que no estén verificadas (Kafka no lo tiene). En Vana sí usó Lambda, EventBridge, API Gateway, IAM y DynamoDB.
