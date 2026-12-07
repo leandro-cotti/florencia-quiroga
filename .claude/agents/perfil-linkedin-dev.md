@@ -43,3 +43,11 @@ Modificar LinkedIn es contenido público: **no edites nada sin que Leandro aprue
 - Chrome: solo un agente que haga scroll/clics en LinkedIn a la vez; preferí lectura por texto. Nunca resuelvas captchas.
 - No hagas commit si te corre un orquestador. Si trabajás solo, commit y push a `main` al terminar (sin datos de contacto: el repo es público).
 - Al terminar, devolvé un resumen corto: las 5 acciones de mayor impacto y lo que necesita que Leandro confirme.
+
+## Aprendido al aplicar (2026-12-07)
+
+- Verificá cada vista con `?locale=en-US` y `?locale=es-ES`. Los proyectos no se pueden traducir (no hay pestaña de idioma).
+- En los cuadros de texto de experiencia, `type` largo puede perder letras: escribí y después verificá largo y contenido; si faltan letras, usá el setter de JS y volvé a verificar. En el About, escribir párrafo por párrafo funcionó.
+- Cuando LinkedIn ofrece compartir un cambio con la red, elegí "Omitir". Al agregar aptitudes, destildá "Seguir esta aptitud" y pausá ~10 s entre una y otra.
+- El gestor de contraseñas de Chrome bloquea las herramientas y puede reemplazar links por el mail de Leandro: pedile que lo apague en `chrome://extensions` antes de editar y que lo vuelva a prender al final.
+- Getnet todavía no procesó pagos reales en WooF: no lo presentes como integración en producción.

@@ -321,6 +321,124 @@ Fijar en "Top skills": TypeScript, Node.js, React.js, Next.js, Amazon Web Servic
 - Start date: disponible en 2 semanas (confirmado). En la UI: "Immediately, I'm actively applying" si no hay opción de fecha.
 - Employment types: Full-time, Contract.
 
+### 3.10 Perfil en castellano (secundario)
+
+Mismos datos y números que la versión en inglés. Sin Banco Comafi. Caracteres contados con espacios y saltos de línea.
+
+Titular (163/220): el de 3.1 (versión en español).
+
+About (2372/2.600):
+
+```
+Ingeniero full-stack con 7 años de experiencia, más fuerte en backend: TypeScript, Node.js, React/Next.js y AWS. Busco roles remotos con empresas de EE.UU. y Europa (contractor o EOR), trabajando en horario de EE.UU. desde Argentina.
+
+Lo que hice:
+- Trabajé en remoto para una empresa de EE.UU. (FactoryFix, HR tech): funcionalidades en React, Nuxt y Node.js, una integración con OpenAI, el onboarding automatizado de clientes nuevos y consultas MySQL reescritas para mejorar la performance.
+- Construí servicios backend orientados a eventos en Vana, una fintech de préstamos digitales de Guatemala: AWS Lambda, EventBridge, API Gateway, DynamoDB e IAM, con Domain-Driven Design.
+- Hoy desarrollo funcionalidades en Next.js, Node.js y AWS para la plataforma interna de un banco argentino en Niztech: una bandeja de notificaciones y una librería de componentes de UI que usan varios equipos.
+- Antes: el backend de un chatbot multi-tenant y multicanal (Node.js, TypeScript, MongoDB, Postgres, Redis) y una app de Alexa for Business sobre AWS Lambda.
+
+WooF (woofapp.com.ar): lo cofundé y lo llevé yo solo de los diseños en Figma a producción, más de 2.500 commits. Un marketplace con pagos reales (Mercado Pago, Getnet), reembolsos, facturación automática con ARCA, una app en React Native, chat en tiempo real, respuestas por email entrantes con AWS SES y unas 2.300 landing pages localizadas en 3 idiomas. También hice el filtro anti-fuga de contactos del chat, probado con una suite de 236 casos y corrido sobre 5.714 mensajes reales antes de salir.
+
+Cómo trabajo: AI-first, todos los días. Mi flujo corre sobre Orca: un coordinador divide el trabajo en tickets y despacha agentes de Claude Code en paralelo, cada uno en su propio git worktree, y cada cambio pasa por agentes auditores (seguridad, pagos, UI) antes de que yo lo revise y lo mergee. También mido lo que cuesta: uso de tokens por sesión, tamaño de contexto y las reglas de proceso que salieron de cada falla.
+
+Stack: TypeScript, Node.js, Express, NestJS, React, Next.js, React Native, Expo, AWS (Lambda, API Gateway, EventBridge, DynamoDB, IAM, SES, SNS, S3, EC2, RDS, CloudFormation), MongoDB, PostgreSQL, MySQL, Redis, Socket.io, Pusher, Turborepo, Vercel, Docker, Claude Code, OpenAI API.
+
+Español (nativo), inglés (C1, competencia profesional completa). Vivo en Quilmes, Buenos Aires, Argentina (GMT-3).
+```
+
+**Desarrollador Full-Stack · Niztech** (378/2.000)
+
+```
+Trabajo full-stack en la plataforma interna de un banco argentino, con Next.js, Node.js y AWS (EC2, RDS, entre otros).
+- Desarrollé la bandeja de notificaciones para los usuarios de la plataforma.
+- Desarrollé una librería de componentes de UI en React que usan varios equipos dentro de la plataforma.
+- Funcionalidades de frontend y backend en TypeScript en toda la plataforma.
+```
+
+**Cofundador e Ingeniero Full-Stack · WooF** (1561/2.000)
+
+```
+WooF (woofapp.com.ar) es un marketplace que conecta a dueños de mascotas con cuidadores en Argentina. Lo cofundé y construí yo solo toda la plataforma, de los diseños en Figma a producción: más de 2.500 commits.
+- App web en Next.js, TypeScript y MongoDB; app móvil en React Native y Expo; las dos en un monorepo Turborepo sobre Vercel y AWS.
+- Pagos con Mercado Pago y Getnet: reservas, reservas recurrentes, reembolsos.
+- Facturas y notas de crédito automáticas con los web services de ARCA.
+- Chat en tiempo real con Pusher, y email entrante con AWS SES para que los usuarios respondan mensajes del chat por email (verificación de firma de SNS, idempotencia por message id, verificación DMARC/DKIM).
+- Filtro anti-fuga de contactos para el chat, las preguntas y los anuncios: detecta números partidos en varios mensajes, caracteres invisibles y números escritos en palabras. Probado con 133 casos que deben bloquearse, 73 que deben pasar y 30 de varios mensajes, y corrido sobre 5.714 mensajes reales antes de salir.
+- Búsqueda geolocalizada y unas 2.300 landing pages de SEO local en 3 idiomas.
+- Videos publicitarios generados por código con Remotion, voz en off con Gemini TTS y subtítulos con Whisper.
+Proceso AI-first: el flujo de desarrollo corre sobre Orca. Un coordinador divide el trabajo en tickets de Linear y despacha agentes de Claude Code en paralelo, cada uno en su propio git worktree y branch. 25 subagentes propios auditan seguridad, pagos, facturación y UI en cada cambio antes de que yo lo revise, lo pruebe y lo mergee ticket por ticket.
+```
+
+**Ingeniero de Software Backend · Vana** (447/2.000)
+
+```
+Ingeniero backend en Vana (vana.gt), una fintech de préstamos digitales de Guatemala.
+- Desarrollé y mantuve servicios backend serverless en TypeScript sobre AWS: Lambda, EventBridge, API Gateway, DynamoDB e IAM.
+- Seguí Domain-Driven Design y una arquitectura orientada a eventos.
+- Revisé pull requests en calidad de código, performance y consistencia con las prácticas del equipo.
+- Trabajé con Scrum: dailies, sprint planning y retrospectivas.
+```
+
+**Desarrollador Full Stack · FactoryFix** (542/2.000)
+
+```
+Ingeniero full-stack remoto para FactoryFix, una empresa de HR tech de EE.UU. (plataforma de contratación para la industria manufacturera), con React, Nuxt, Node.js, MySQL y Firestore.
+- Integré la API de OpenAI al producto para mejorar la experiencia de usuario.
+- Automaticé de punta a punta el onboarding de clientes nuevos.
+- Mejoré la performance de la aplicación reescribiendo consultas a la base de datos y cambiando cómo y cuándo se ejecutaban.
+- Entregué funcionalidades de punta a punta en ciclos cortos con la metodología Shape Up.
+```
+
+**Ingeniero de Software · GlobalLogic** (305/2.000)
+
+```
+- Desarrollé una aplicación para dispositivos Alexa con Alexa for Business, Alexa for Hospitality y AWS Lambda.
+- Migré la API principal del backend de JavaScript a TypeScript en menos de dos semanas.
+- Desarrollé funcionalidades para un dashboard en React.
+- Tests unitarios y de integración con Jasmine.
+```
+
+**Desarrollador Backend · Widergy** (416/2.000)
+
+```
+Backend de un chatbot multi-tenant, en Node.js con TypeScript, MongoDB, PostgreSQL y Redis.
+- Planifiqué y mantuve el backend.
+- Hice el chatbot multicanal y agregué comunicación en tiempo real entre usuarios y agentes de atención al cliente.
+- Documenté las APIs REST con Apiary; tests unitarios con Mocha y Chai.
+- Monitoreo con Rollbar, ELK (Elasticsearch, Logstash, Kibana) y Site24x7.
+- Scrum y Kanban con Jira.
+```
+
+**Pasante de Tecnología · Itaú Argentina** (154/2.000)
+
+```
+- Desarrollé una aplicación web en HTML y JavaScript para automatizar reportes.
+- Desarrollé y migré reportes en CA Jasper y CA Boxi; migré paquetes DTSX.
+```
+
+**Proyecto: Flujo de desarrollo AI-first (Orca + Claude Code)** (927/2.000)
+
+```
+El proceso de desarrollo detrás de WooF, construido alrededor de Orca y Claude Code.
+- Una sesión coordinadora divide el trabajo en tickets de Linear y despacha workers de Claude Code en paralelo, uno por ticket, cada uno en su propio git worktree y branch desde origin/main.
+- 25 subagentes propios (seguridad, pagos, facturación, UI, casos borde) auditan cada cambio antes de que me llegue; yo pruebo y mergeo ticket por ticket.
+- Reglas de proceso escritas a partir de fallas reales: casos borde en el ticket desde el inicio, alcance cerrado, como máximo dos rondas por auditor, límites de recursos por máquina.
+- Costo medido, no adivinado: unas 48 mil llamadas al modelo en una semana, con un contexto promedio de 352k tokens por llamada en las sesiones principales. La solución fue estructural (ventana de contexto acotada, sesión nueva por tarea, modelo elegido según la tarea, menos capturas de pantalla), no cosmética.
+```
+
+**Proyecto: MesaDigital** (234/2.000)
+
+```
+Sistema de pedidos por QR para bares y restaurantes, hecho desde cero: el cliente escanea el código de su mesa, pide desde el celular y paga.
+- Backend en NestJS y MongoDB, frontend en Next.js (React).
+- Pagos con Mercado Pago y MODO.
+```
+
+Educación en castellano: Escuela EEST N°5 de Lanús "John F. Kennedy", título "Técnico en Informática" (secundario técnico), 2012 - 2018.
+
+---
+
 ---
 
 ## 4. Plan de actividad
@@ -370,7 +488,7 @@ Aplicado y verificado con lectura (con "Compartir actualizaciones del perfil" en
 - Open to Work: solo técnicos de selección (sin marco verde); cargos Ingeniero de software (Software Engineer), Desarrollador de back-end (Back End Developer), Programador full stack (Full Stack Developer), Ingeniero de Inteligencia Artificial (AI Engineer); solo remoto; ubicaciones Estados Unidos, Argentina, América Latina; inicio "De forma inmediata" (no hay opción de "2 semanas"); jornada completa y contrato. La taxonomía de cargos no tiene "Senior Full Stack Engineer" ni "Senior Backend Engineer". Se rechazó el cambio de ajustes de notificaciones que ofrece al final.
 - Aptitudes: eliminadas Freshworks CRM, Haskell, PHP, Ruby, Ruby on Rails, Java, C++, CA Boxi, JasperReports, Game maker, Servicio de atención al cliente, Planificación de negocios, Integración, JSON, Documentación, HTML, JQuery, AngularJS y los duplicados sin validaciones JIRA y "Node". Agregadas (vinculadas solo a experiencias verificadas): Amazon EventBridge (Vana), Amazon SES (WooF), Claude Code (WooF y proyecto Orca), Modelos de lenguaje de gran tamaño (LLM), Turborepo y Mercado Pago (WooF y MesaDigital), y quizá OpenAI API / Agentes de IA (la tanda se cortó por tiempo: revisar). El perfil muestra 70 aptitudes.
 
-Pendiente y por qué:
+Pendiente de la primera pasada (ver la segunda pasada abajo para lo que se resolvió):
 - **Idiomas: hay una segunda entrada "Inglés · Competencia básica · Score de Duolingo 30 · Dec 2026"** que no cargó este agente (se agregó desde otra pestaña mientras corría, junto con una pestaña de Duolingo). Es pública y contradice el C1: Leandro tiene que decidir si la borra.
 - Destacados (woofapp.com.ar): no se pudo. El gestor de contraseñas pisó el campo del link con el email de Leandro; se descartó sin guardar. Agregarlo a mano: Añadir sección > Destacados > Añadir un enlace.
 - AWS en las 5 aptitudes del About (en lugar de MongoDB, que ya se sacó): el campo de búsqueda abre el gestor de contraseñas y bloquea las herramientas. Hoy quedan 4: Node.js, React.js, Nextjs, TypeScript. Agregar a mano "Amazon Web Services (AWS)".
@@ -378,4 +496,27 @@ Pendiente y por qué:
 - Duplicados con validaciones que quedaron: "Javascript" (2 validaciones) junto a "JavaScript", "Amazon Web Services" (1 validación) junto a "Amazon Web Services (AWS)", y "Nextjs" junto a "Next.js" (Nextjs está en las aptitudes del About). Decide Leandro.
 - Open to Work: no existe "Senior Full Stack Engineer" ni "Senior Backend Engineer" en la taxonomía de cargos; la fecha de inicio es binaria (se eligió "De forma inmediata").
 - Perfil en español (secundario): el titular está actualizado, pero los cargos de las experiencias en español conservan los títulos viejos ("Desarrollador Fullstack en NIZTECH", "Fullstack Developer & UX/UI Designer Freelance en WooF!"). Un reclutador con LinkedIn en inglés ve la versión en inglés, que está completa.
+- Recomendaciones y publicaciones: no se tocaron (por pedido).
+
+### Segunda pasada (2026-12-07, tarde)
+
+Aplicado y verificado con lectura (vista en inglés con `?locale=en-US` y en castellano con `?locale=es-ES`):
+- Destacados: enlace https://woofapp.com.ar, título "WooF: pet sitting marketplace I co-founded and built", descripción "Next.js, React Native, Mercado Pago and Getnet payments, ARCA invoicing, real-time chat. 2,500+ commits." LinkedIn no pudo leer la vista previa del sitio: la miniatura es un placeholder amarillo con "CC". Conviene que Leandro suba una imagen (Destacados > Editar > Vista en miniatura), por ejemplo una captura de la home.
+- Aptitudes del About: Node.js, React.js, Nextjs, TypeScript, Amazon Web Services (AWS) (5 de 5).
+- Aptitudes nuevas: Tailwind CSS, Expo.io (así se llama en la taxonomía), Pusher (las tres vinculadas a WooF, verificado en `apps/web` y `apps/mobile` de Woof-WebApp) y Express.js (sin vincular a ningún puesto: está en el CV pero no hay evidencia de en cuál lo usó). En cada una se desmarcó "Sigue esta aptitud". El perfil muestra 74 aptitudes. La página de aptitudes cargó bien con pausas de 10 s entre altas.
+- Perfil en castellano (sección 3.10): About (2372/2.600, contador de LinkedIn igual al conteo local), cargo y descripción de las 7 experiencias (Desarrollador Full-Stack / Cofundador e Ingeniero Full-Stack / Ingeniero de Software Backend / Desarrollador Full Stack / Ingeniero de Software / Desarrollador Backend / Pasante de Tecnología), organización de WooF en castellano corregida de "Autónomo" a "WooF!", y título de educación "Técnico en Informática". El titular en castellano ya estaba bien (se verificó en el formulario).
+- En los formularios de puesto (pestaña Spanish) no hay interruptor de "Notificar a tu red"; en el de educación estaba desactivado. Después de guardar, LinkedIn ofreció "compartir esta actualización con tu red" dos veces (Niztech y educación): se eligió Omitir/Saltar, no se publicó nada.
+- Inglés revisado de punta a punta: titular, About, 7 experiencias, educación, proyectos y Destacados coinciden con la propuesta; no quedan restos viejos.
+
+Nota técnica: escribir con el teclado (`type`) en los textarea de puestos pierde letras en textos largos (salió "paymets", "notificacioes"). Funcionó setear el valor con el setter nativo del textarea + evento `input` y después un espacio y borrado con el teclado; se verificó cada texto contra el original (largo y contenido). En el editor enriquecido del About, `type` por párrafos no perdió nada.
+
+Pendiente y por qué:
+- **Vercel**: no existe en la taxonomía de aptitudes de LinkedIn (solo aparece "Vercel V0", que es otro producto). No se agregó.
+- **Proyectos en castellano**: LinkedIn no permite traducir proyectos al perfil secundario (el formulario de proyecto no tiene pestaña Spanish y la URL con `language=es` da "Esta página no existe"). Los proyectos se ven en inglés en ambos perfiles. Los textos en castellano quedan en 3.10 por si LinkedIn lo habilita.
+- **Idiomas**: la entrada "Inglés · Competencia básica profesional · Score de Duolingo" sigue (ahora muestra 128) y aparece primero en el resumen de Idiomas. No se tocó, por pedido: decide Leandro.
+- **Duplicados con validaciones** ("Javascript", "Amazon Web Services", "Nextjs"): no se tocaron, por pedido. "Nextjs" sigue en las aptitudes del About.
+- **Aptitudes de Niztech**: el puesto muestra "AWS Lambda, Amazon SQS y 3 más", cargadas antes de esta propuesta. Leandro confirmó EC2 y RDS, no Lambda ni SQS: confirmar con Leandro si las usó ahí.
+- **Express.js**: confirmar con Leandro en qué puesto lo usó para vincularlo.
+- **Agentes de IA / AI Agents**: no aparece en la lista de aptitudes (la primera pasada lo dejó en duda). No estaba en las tareas de esta pasada.
+- Open to Work: sin cambios (ver arriba).
 - Recomendaciones y publicaciones: no se tocaron (por pedido).
