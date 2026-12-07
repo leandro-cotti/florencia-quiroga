@@ -14,6 +14,12 @@ Objetivo: posición remota de desarrollador (Senior Full Stack / Backend, TypeSc
 4. Quien orquesta consolida en `tanda_AAAA-MM-DD.md`, deduplica y agrega las posiciones nuevas a `postulaciones_vistas.txt` (formato `empresa | rol | url`).
 5. Commit y push a `main`.
 
+## Buscar gente para contactar en LinkedIn
+
+Pedí "buscá publicaciones en LinkedIn de gente a la que le pueda escribir". El agente es `.claude/agents/contactos-linkedin-dev.md`: usa Chrome con la sesión de Leandro (dejá la pestaña visible), solo lee y deja por persona una nota de conexión y un mensaje directo en el estilo del mensaje que le consiguió el puesto en Niztech. Salida en `contactos_linkedin_AAAA-MM-DD.md`; lo que ya se vio, en `contactos_vistos.txt`; a quién se le escribió, en `contactos.md`.
+
+Solo posiciones con pago en USD (contractor o EOR/staffing en USD), nunca relación de dependencia local.
+
 ## Archivos
 
 - `tanda_*.md`: posiciones verificadas de cada tanda.
