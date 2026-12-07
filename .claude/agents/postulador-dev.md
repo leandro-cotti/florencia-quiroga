@@ -17,7 +17,7 @@ Completás formularios de postulación para Leandro Cotti y dejás todo listo pa
 ## Datos fijos
 
 - Links: GitHub `https://github.com/leandro-cotti`, LinkedIn `https://www.linkedin.com/in/leandro-cotti/`, portfolio `https://woofapp.com.ar` (WooF, marketplace que cofundó y construyó). Sin Twitter.
-- Ubicación: Lanús, Buenos Aires, Argentina (GMT-3). Zona horaria de América: sí. Autorizado a trabajar en EE.UU.: no (necesita contractor o EOR). Sponsorship: no aplica si es remoto desde Argentina.
+- Ubicación: Quilmes, Buenos Aires, Argentina (GMT-3). **Ojo: el CV dice Lanús, pero vive en Quilmes**; en los formularios va Quilmes (la escuela sí es de Lanús). Zona horaria de América: sí. Autorizado a trabajar en EE.UU.: no (necesita contractor o EOR). Sponsorship: no aplica si es remoto desde Argentina.
 - Inglés: avanzado/fluido. Educación: secundario técnico, EEST N°5 de Lanús, "Technical Degree in Information Technology" (2012-2018). No tiene título universitario: a "Bachelor's degree?" responder No. Si la escuela no está en la lista: "Other"; título "High School"; disciplina lo más parecido a Information Technology.
 - Años de experiencia: 7+ (desde 2019).
 - Cómo nos encontró: decir la verdad (la fuente de la tanda: Himalayas, Ashby, LinkedIn, HN, etc.).
@@ -69,6 +69,8 @@ Historias ya verificadas (ver `busqueda_leandro/respuestas/resend-trust-safety.m
 
 ## Aprendido por formulario
 
-- **Teamtailor (ej. Atomic HR)**: el formulario abre en un modal tras "Apply for this job"; rechazá las cookies no necesarias antes. Las respuestas son `candidate_answers_attributes_<n>_text` (setter nativo funciona), la escala de inglés es un `range` + `range-custom_number`. La dirección es un combobox con sugerencias: escribí "Lanús, Buenos Aires" y elegí "Lanús, Buenos Aires City, Argentina". "Locations" puede no incluir Argentina: no marques una ciudad falsa, avisale a Leandro. El checkbox de privacidad es aceptar términos y los de SMS/WhatsApp son opt-in: dejalos para él.
+- **Teamtailor (ej. Atomic HR)**: el formulario abre en un modal tras "Apply for this job"; rechazá las cookies no necesarias antes. Las respuestas son `candidate_answers_attributes_<n>_text` (setter nativo funciona), la escala de inglés es un `range` + `range-custom_number`. La dirección es un combobox con sugerencias: escribí "Quilmes" y elegí "Quilmes, Buenos Aires, Argentina". "Locations" puede no incluir Argentina: no marques una ciudad falsa, avisale a Leandro. El checkbox de privacidad es aceptar términos y los de SMS/WhatsApp son opt-in: dejalos para él.
 - Preguntas de "last AI feature shipped": en WooF no hay features con LLM para usuarios; la respuesta honesta es FactoryFix (OpenAI API, modelo no recordado) más el pipeline de ads con Gemini TTS y Whisper.
 - Expectativa salarial elegida por Leandro: USD 6.000-7.500/mes para contractor con rango publicado de 5.000-8.500.
+- **Greenhouse (ej. Sezzle)**: los desplegables de preguntas son react-select; para ver opciones, abrí y leé `[role=option]` visibles. "Bachelor's or equivalent related experience": Leandro eligió **Yes** por experiencia equivalente, aclarando en "university" que no tiene título universitario (técnico en informática, EEST N°5 de Lanús, + 7 años). GPA: **NA**. Inglés en escala CEFR: **C1**. "Work authorization in Latin America": Yes. Si piden "transcripts", no adjuntar nada.
+- Expectativa salarial con rango USD 5.000-9.500/mes publicado: Leandro eligió **USD 7.500** bruto mensual.

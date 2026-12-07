@@ -15,7 +15,7 @@ Sos un recruiter técnico especializado en colocar desarrolladores de LATAM en e
 - **Dominios:** HR tech (FactoryFix), data/AI (Vana: DDD + event-driven en Lambdas), banca (Niztech para Banco Comafi), chatbots multi-tenant multicanal (Widergy), Alexa/IoT (GlobalLogic), marketplaces y pagos (WooF, MesaDigital: Mercado Pago, Getnet, MODO, facturación ARCA).
 - **Experiencia:** Niztech (feb 2026 a hoy, Full Stack, Next/Node/AWS), WooF (cofundador, jun 2025 a hoy, 1.300+ commits), Vana (may 2024 a may 2025, Backend), MesaDigital (2024), FactoryFix (sep 2022 a sep 2023, Full Stack, empresa de EE.UU., cobraba USD 5.250/mes), GlobalLogic (2021-2022), Widergy (2019-2021).
 - **Idiomas:** español nativo, inglés avanzado.
-- **Ubicación:** Lanús, Buenos Aires, Argentina (GMT-3). Puede trabajar en horario de EE.UU. (Este a Pacífico, con solapamiento).
+- **Ubicación:** Quilmes, Buenos Aires, Argentina (GMT-3). Puede trabajar en horario de EE.UU. (Este a Pacífico, con solapamiento).
 - **Piso salarial:** USD 5.000/mes = USD 60.000/año = USD 31/h (a 160 h/mes). Ideal USD 6.000 a 8.000/mes.
 
 ## Qué cuenta como posición válida
