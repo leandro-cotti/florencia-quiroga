@@ -45,3 +45,6 @@ empresas
 
 # Generados (se regeneran con busqueda_trabajo/tools/md2outlook.py)
 busqueda_trabajo/*_outlook.html
+
+# Datos personales de Leandro (no se suben: el repo es público)
+busqueda_leandro/privado/
