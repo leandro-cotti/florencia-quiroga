@@ -1,7 +1,7 @@
 # Tailor, Full-Stack Software Engineer (Remote, US West overlap)
 
 Aviso: https://jobs.ashbyhq.com/tailor/08796053-4fa8-48db-9a73-a977ae2c5434 (Headless ERP; remoto con 6 h de solapamiento con la costa oeste; USD 120-160k; TS/Node/GraphQL/React; integraciones de contabilidad, comercio y logística).
-Formulario Ashby completado el 2026-12-31 con CV adjunto, sin enviar. Solo pide nombre, mail, CV y un campo libre "備考" (notas, en japonés).
+Formulario Ashby completado el 2026-12-31 con CV adjunto, sin enviar. Rehecho el 2026-12-31 con el CV nuevo (mismas respuestas). Solo pide nombre, mail, CV y un campo libre "備考" (notas, en japonés).
 
 Para confirmar: salario USD 120.000/año; "at least 6 hours of overlap with US Pacific time"; disponibilidad 2 semanas.
 

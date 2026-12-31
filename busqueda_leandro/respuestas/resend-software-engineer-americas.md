@@ -1,7 +1,7 @@
 # Resend, Software Engineer (Americas)
 
 Aviso: https://jobs.ashbyhq.com/resend/2e0dc09e-72be-4f3f-add3-769a43537ab8 (remoto Americas/Europa, USD 140-200k).
-Formulario Ashby completado el 2026-12-31 con CV adjunto, sin enviar. El formulario no pide salario (USD 140.000 queda para cuando lo pregunten). Fuente: "Job board".
+Formulario Ashby completado el 2026-12-31 con CV adjunto, sin enviar. Rehecho el 2026-12-31 con el CV nuevo (mismas respuestas). El formulario no pide salario (USD 140.000 queda para cuando lo pregunten). Fuente: "Job board".
 
 Fuentes: `Woof/Woof-WebApp/docs/tecnico/emails.md` (secciones "Responder por mail", "Visibilidad: dashboard admin de emails", "Supresión"), commits 690d7d1a1 y e4ed3ac35 (2026-11-04). Distinto de `resend-trust-safety.md`: acá el foco es producto end to end y observabilidad de mails.
 

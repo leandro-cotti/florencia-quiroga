@@ -1,7 +1,7 @@
 # Kake, Forward Deployed Engineer
 
 - Fecha: 2026-12-31. Fuente: tanda 2026-12-31. Link: https://kake.co/jobs/forward-deployed-engineer-5977bc1d7bab
-- Estado: formulario listo con CV, sin enviar.
+- Estado: rehecho el 2026-12-31 con el CV nuevo (con Woofy), sin enviar. Nombre: nombre legal completo.
 
 ### Pick the project on your CV closest to this role. Name one decision on it that was yours, what happened because of it, and what you changed once something turned out wrong. (opcional)
 
@@ -13,7 +13,11 @@ Fuente: `Woof/Woof-WebApp/docs/tecnico/orquestacion.md`.
 
 ### Which requirement of this role do you meet least, and how would you close the gap? (opcional)
 
-Hands-on RAG and formal evals in a customer-facing product. My LLM work has been the OpenAI integration I built at FactoryFix (an HR platform, 2023), a Gemini TTS and Whisper pipeline for WooF's ad videos, and mostly the multi-agent development system I run every day (Orca coordinating Claude Code workers and auditor subagents), where I deal with the agent side: task decomposition, context size and token cost, and rules that come out of failures. I haven't shipped embeddings/retrieval or an eval suite to users. I'd close it by building a small RAG and eval harness on the customer's real data early, measuring retrieval on a labeled set before tuning prompts, the same way I validated WooF's chat moderation filter: a case suite built from real data and a replay over real messages before each change.
+LLM systems running with real users, with RAG and formal evals. The closest I have is Woofy, an LLM agent I'm building for WooF. It's pre-launch: built and tested, not yet running with real users. Its first module finds customers who were left without a sitter (the sitter said no or stopped answering) and lines up the three closest compatible sitters to ask, with a person approving each case in an admin queue before anything goes out. Claude Haiku reads the conversation and Sonnet verifies: both have to agree and quote the sitter verbatim. Outputs are structured JSON and the outgoing messages are fixed templates, so the models read but don't write. I evaluated it on 55 real chats: 25 of 31 cases caught with zero false positives, against 12 with 7 false positives for the text patterns it replaces.
+
+Before that, my LLM work was the OpenAI integration I built at FactoryFix (2023), a Gemini TTS and Whisper pipeline for WooF's ad videos, and the multi-agent development system I run every day (Orca coordinating Claude Code workers and auditor subagents). I haven't shipped embeddings/retrieval yet. I'd close it by building a small RAG and eval harness on the customer's real data early: a labeled set first, retrieval measured before tuning prompts, the same way I validated Woofy and WooF's chat moderation filter (case suites from real data and a replay over real messages before each change).
+
+Fuente Woofy: `~/Documents/Workspaces/Woof/wt-woofy/docs/producto/woofy.md` (rama woofy-piloto, sin mergear).
 
 ### Describe one time AI gave you a result at work that looked right but was wrong. How did you catch it, and what do you check differently now? (opcional)
 
@@ -26,7 +30,7 @@ Fuente: `Woof/Woof-WebApp/docs/tecnico/orquestacion.md` (FLU-6: React Compiler r
 ## Quedó para Leandro
 
 - "What work would you turn down?" (opcional): vacía, depende de él.
-- "How was this application prepared?" (opcional): sin marcar. Lo honesto es "filled with help from AI".
+- "How was this application prepared?": marcado "I filled it in with help from an AI assistant" (lo pidió Leandro).
 - reCAPTCHA y envío.
 - No hay campo de salario. Referencia de la tanda:  USD 7.000/mes (para confirmar).
 

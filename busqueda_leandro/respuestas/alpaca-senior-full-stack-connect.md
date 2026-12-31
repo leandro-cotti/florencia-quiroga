@@ -11,9 +11,9 @@ Formulario Greenhouse completado el 2026-12-31 con CV adjunto, sin enviar. Fuent
 - Demográficas: Decline To Self Identify (género e hispano), "I don't wish to answer" (veterano)
 - Cover letter (texto manual): abajo
 
-## Falta (obligatorio, lo completa Leandro)
-- "Please provide full mailing address (permanent & shipping)": no tengo la dirección postal.
-- "Please provide your full legal birth name (as seen on government-issued ID)": no sé si tiene segundo nombre.
+## Rehecho el 2026-12-31 con el CV nuevo
+- Dirección postal (permanente y de envío) y nombre legal completo: cargados desde `busqueda_leandro/privado/datos_formularios.md` (no se copian acá).
+- Cover letter igual, con "from Quilmes, Buenos Aires (GMT-3)".
 
 Fuentes: `Woof/Woof-WebApp/docs/tecnico/getnet.md` (sin idempotency key, candado, cancelar antes de crear, re-consulta antes de confirmar, devoluciones solo por portal, PRO-232 con Cód. Aut.), `docs/tecnico/auth.md` (Auth0 con UI propia, Google/Apple, Apple con credenciales propias, magic link atado a _id + email, app de Auth0 aparte para localhost).
 

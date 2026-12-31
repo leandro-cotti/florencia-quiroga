@@ -1,7 +1,7 @@
 # Kake, Senior Backend Engineer (NodeJS)
 
 - Fecha: 2026-12-31. Fuente: tanda 2026-12-31. Link: https://kake.co/jobs/senior-backend-engineer-e037709d27b6
-- Estado: formulario listo con CV, sin enviar.
+- Estado: rehecho el 2026-12-31 con el CV nuevo (con Woofy), sin enviar. Nombre: nombre legal completo.
 - Desplegables: experiencia "6 to 8 years"; Python "No experience." (para confirmar); GCP/Kubernetes "No experience.".
 - Kake permite redactar con ayuda de IA.
 
@@ -44,7 +44,7 @@ Fuente: `Woof/Woof-WebApp/docs/tecnico/orquestacion.md` (FLU-6: React Compiler r
 ## Quedó para Leandro
 
 - "What work would you turn down?" (opcional): vacía, depende de él.
-- "How was this application prepared?" (opcional): sin marcar. Lo honesto es "filled with help from AI".
+- "How was this application prepared?": marcado "I filled it in with help from an AI assistant" (lo pidió Leandro).
 - reCAPTCHA y envío.
 - No hay campo de salario. Referencia de la tanda:  USD 6.500/mes (para confirmar).
 

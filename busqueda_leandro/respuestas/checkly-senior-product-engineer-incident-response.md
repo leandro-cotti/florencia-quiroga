@@ -1,7 +1,7 @@
 # Checkly, Senior Product Engineer (Incident Response)
 
 Aviso: https://jobs.ashbyhq.com/checkly/78434cff-4328-4e62-ad33-5ce9c7b8ff79 (remoto UTC-3 a UTC+3, EUR 79-97k tier España/Polonia, EUR 88-107k tier UK/Alemania, más stock options; Vue/TS/Go/Postgres/ClickHouse/AWS; AI-first).
-Formulario Ashby completado el 2026-12-31 con CV adjunto, sin enviar. Fuente: Hacker News.
+Formulario Ashby completado el 2026-12-31 con CV adjunto, sin enviar. Rehecho el 2026-12-31 con el CV nuevo (con Woofy) y un párrafo de Woofy en la respuesta de IA. Fuente: Hacker News.
 
 Fuentes: `Woof/Woof-WebApp/docs/tecnico/performance.md` ("Después de cada deploy, ~3 minutos de 500", 30/12/2026) y commit `94b8d0525`; `vercel logs` de producción: 43 respuestas 500 entre 12:32 y 12:35 del 30/12 y cero 500 desde las 13:00 del 30/12 hasta el 31/12 a las 04:40 (varios deploys a producción en el medio). `docs/tecnico/orquestacion.md` (regla del 18/12: FLU-6 rompió el registro de 12:50 a 15:51), `docs/tecnico/consumo-de-tokens.md`, commit `619b3aab9` (pago aprobado tarde confirma la reserva), suite del filtro anti-fuga (133 + 73 + 30 = 236 casos, replay sobre 5.714 mensajes), `git rev-list --count origin/main` = 3.343.
 
@@ -23,6 +23,8 @@ AI is how I build, not a side tool. My main tool is Orca and its orchestrator, w
 - Before a worker can report done, it runs my auditor subagents (security, payments, tax invoicing, UI/UX, edge cases, runtime performance). I test and merge ticket by ticket (In Progress, In Review, Done).
 - The process is a list of things that went wrong, written down so the next run reads them: edge cases go into the ticket spec up front (one ticket got redispatched seven times because they showed up one at a time), auditors get at most two rounds, scope is closed, and the coordinator checks memory and load because too many workers ran the machine out of processes. After a compiler change broke sign-up in production for three hours with every evaluator green, a cross-cutting change isn't done until someone completes the critical flows end to end in its preview, not just loads the pages.
 - I measure it: one week was about 48k model calls with an average context of 352k tokens, and the fix was structural (bounded context, a fresh session per task, event-driven waits instead of polling), not prompt tweaks.
+
+In the product, I'm building Woofy, WooF's first LLM agent (pre-launch, not live with users yet). Its first module reads booking chats to find clients left without a sitter and proposes nearby compatible sitters, with a human approving each case. Claude Haiku reads, Sonnet/Opus verify (two models must agree and quote the chat verbatim), outputs are structured JSON, and there's PII masking and a monthly spend cap. On 55 labeled real chats it caught 25 of 31 cases with zero false positives, where the old regex caught 12 with 7 false positives.
 
 Outside coding: WooF's ad videos are rendered in code with Remotion, Gemini TTS voiceovers and Whisper captions, and at FactoryFix I built the OpenAI integration in the HR platform. GitHub Copilot I use only occasionally. I read Immanuel's post on running 10 to 20 agents at once; on my 16 GB machine the practical limit is two workers, so I'm curious how you handle review throughput at that scale.
 

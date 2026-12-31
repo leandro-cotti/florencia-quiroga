@@ -1,7 +1,7 @@
 # Kake, Senior Full Stack Engineer (Node/React)
 
 - Fecha: 2026-12-31. Fuente: tanda 2026-12-31. Link: https://kake.co/jobs/senior-full-stack-engineer-node-react-24d7dfc3858e
-- Estado: formulario listo con CV, sin enviar.
+- Estado: rehecho el 2026-12-31 con el CV nuevo (con Woofy), sin enviar. Nombre: nombre legal completo.
 - Desplegables: front-end "Intermediate (2-5 years)" (para confirmar: podría ser Expert); Node.js "Strong experience (build and maintain APIs regularly)"; fullstack "Very comfortable".
 
 ### Pick the project on your CV closest to this role. Name one decision on it that was yours, what happened because of it, and what you changed once something turned out wrong. (opcional)
@@ -27,7 +27,7 @@ Fuente: `Woof/Woof-WebApp/docs/tecnico/orquestacion.md` (FLU-6: React Compiler r
 ## Quedó para Leandro
 
 - "What work would you turn down?" (opcional): vacía, depende de él.
-- "How was this application prepared?" (opcional): sin marcar. Lo honesto es "filled with help from AI".
+- "How was this application prepared?": marcado "I filled it in with help from an AI assistant" (lo pidió Leandro).
 - reCAPTCHA y envío.
 - No hay campo de salario. Referencia de la tanda:  USD 6.500/mes (para confirmar).
 

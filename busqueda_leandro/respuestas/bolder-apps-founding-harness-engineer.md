@@ -1,7 +1,7 @@
 # Bolder Apps (para startup de "AI coworker"), Founding Harness Engineer (AI Agents)
 
 Aviso: https://apply.workable.com/bolderapps/j/7231452667/ (contract con camino a full-time + equity; remoto desde LATAM o Europa del Este con solape con horario del Pacífico; runtime de agentes, evals, approval gates, multi-tenant).
-Formulario Workable completado el 2026-12-31 con CV adjunto, sin enviar. Fuente: tanda de boards (Himalayas).
+Formulario Workable completado el 2026-12-31 con CV adjunto, sin enviar. Rehecho el mismo día: Workable restauró el borrador; se reemplazó el CV por el nuevo y se sumó Woofy al write-up ("shipped agent to real users" sigue en No). Fuente: tanda de boards (Himalayas).
 
 ## Respuestas cargadas
 - Desired HOURLY compensation (USD): 44 (equivale a ~USD 7.000/mes a 160 h). Para confirmar.
@@ -28,4 +28,6 @@ One real failure: three times a worker reported "no P0/P1" while its auditors we
 
 What I changed: the done message must reflect the last completed pass of every auditor; auditors are capped at two rounds, after which remaining P1s are listed and I decide; and the coordinator lists edge cases in the spec before approving a plan. Each of these lives in the orchestration doc that every coordinator reads on start, so the harness improves from its own failures.
 
-What I'd add for a customer-facing agent: a regression suite of recorded conversations that runs on every prompt or model change, and per-tenant isolation of context and tools. I have that pattern on the deterministic side (WooF's contact-leak filter has over 200 cases built from real conversations), but not yet for LLM behavior.
+Closest to a customer-facing agent: Woofy, WooF's automated assistant, built and launching soon (not live yet). When a sitter declines or doesn't answer, it detects the stranded client, asks the three closest compatible sitters and connects the first one who says yes. It can't book, charge or talk about prices, and every outbound message waits for human approval in an admin queue. Claude Haiku reads the chat and Sonnet confirms, both quoting the sitter verbatim; the models only return structured JSON, messages are fixed templates validated before sending, contacts are masked before anything reaches the API, and a monthly spend cap reserves the maximum cost before each call. Eval so far: 55 real chats labeled by hand, 25 of 31 caught with 0 false positives (keyword rules: 12 with 7). That's small, one labeler, and run through subagents rather than the API, so the next step is shadow mode on live traffic, with evaluator and red-team agents on every change.
+
+What I'd still add: a regression suite of recorded conversations that runs on every prompt or model change, and per-tenant isolation of context and tools.

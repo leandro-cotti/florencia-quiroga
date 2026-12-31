@@ -1,7 +1,7 @@
 # Clera (cliente anónimo, fintech de trading), Senior Backend Engineer, Real-time Data
 
 Aviso: https://jobs.ashbyhq.com/Clera/1dfba7fb-6a1b-4eb4-bd3c-351af3c38a89 ("Salary up to $120,000 annually", "Fully remote"). Clera es un recruiter con IA que publica avisos anónimos de clientes.
-Formulario Ashby completado el 2026-12-31 con CV adjunto, sin enviar. Fuente: tanda de boards (Himalayas).
+Formulario Ashby completado el 2026-12-31 con CV adjunto, sin enviar. Rehecho el mismo día con el CV nuevo (mismos datos). Fuente: tanda de boards (Himalayas).
 
 ## Datos cargados
 - Name, Email, LinkedIn, CV adjunto

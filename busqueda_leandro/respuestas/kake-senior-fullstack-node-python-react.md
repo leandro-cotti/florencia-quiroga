@@ -1,7 +1,7 @@
 # Kake, Senior Fullstack Engineer (Node/Python + React)
 
 - Fecha: 2026-12-31. Fuente: tanda 2026-12-31. Link: https://kake.co/jobs/senior-fullstack-engineer-node-python-react-9782e255b359
-- Estado: formulario listo con CV, sin enviar.
+- Estado: rehecho el 2026-12-31 con el CV nuevo (con Woofy), sin enviar. Nombre: nombre legal completo.
 
 ### Do you have 5+ years of professional full-stack experience with React/TypeScript on the frontend and Node.js or Python on the backend?
 
@@ -13,15 +13,15 @@ Yes, on AWS. At my current client (an Argentine bank's internal platform, throug
 
 ### Do you have experience building or deploying LLM or agent-based systems in production? If yes, briefly describe the system and your role in it.
 
-Yes, with one caveat on scope: the agent system I run in production is my own development pipeline, not a user-facing product.
+Yes, with one caveat on scope: the agent system I run in production is my own development pipeline, and my user-facing agent is still pre-launch.
 
-On WooF I use Orca to orchestrate Claude Code workers. A coordinator session splits work into Linear tickets and dispatches workers in parallel, each on its own git worktree and branch from origin/main. Every worker runs auditor subagents (security, payments, tax invoicing, UI/UX, edge cases) before it reports done, and I test and merge ticket by ticket.
+On WooF I use Orca to orchestrate Claude Code workers. A coordinator session splits work into Linear tickets and dispatches workers in parallel, each on its own git worktree and branch from origin/main. Every worker runs auditor subagents (security, payments, tax invoicing, UI/UX, edge cases) before it reports done, and I test and merge ticket by ticket. My role: I designed the orchestration and the harness rules, and most of them come from failures. One ticket got 9 UI-evaluator passes in a row, so auditors are capped at 2 rounds and the coordinator decides what's left. I also measured its cost: about 48 thousand model calls a week with an average context of 352k tokens, which showed the cost came from resending huge histories on every turn. The fix was structural: a bounded context window and a fresh session per task.
 
-My role: I designed the orchestration and the harness rules, and most of them come from failures. One ticket got 9 UI-evaluator passes in a row, so auditors are capped at 2 rounds and the coordinator decides what's left. Edge cases go into the ticket spec up front. The coordinator enforces machine limits (2 workers at most). I also measured its cost: about 48 thousand model calls a week with an average context of 352k tokens, which showed the cost came from resending huge histories on every turn, not from what each step read. The fix was structural: a bounded context window and a fresh session per task.
+I'm also building Woofy, an LLM agent for WooF's customers. It's built and evaluated but not yet running with real users. Its first module finds customers who were left without a sitter and lines up the three closest compatible sitters, with a person approving each case before anything goes out. Claude Haiku reads the chat and Sonnet verifies (both must agree and quote the sitter verbatim), outputs are structured JSON, outgoing messages are fixed templates, personal data is masked before it reaches the model, and it has a monthly spend cap, off/shadow/pilot modes and a 20% control group. On 55 real chats it caught 25 of 31 cases with zero false positives, against 12 with 7 false positives for the regex rules it replaces.
 
-User-facing, I built the OpenAI integration at FactoryFix (2023) and an ad-video pipeline for WooF with Gemini TTS voiceovers and Whisper captions. I haven't shipped RAG or formal evals to users.
+Before that, I built the OpenAI integration at FactoryFix (2023) and an ad-video pipeline for WooF with Gemini TTS voiceovers and Whisper captions. I haven't shipped RAG to users.
 
-Fuentes: `docs/tecnico/orquestacion.md`, `docs/tecnico/consumo-de-tokens.md`.
+Fuentes: `docs/tecnico/orquestacion.md`, `docs/tecnico/consumo-de-tokens.md`, `wt-woofy/docs/producto/woofy.md`.
 
 ### Pick the project on your CV closest to this role. Name one decision on it that was yours, what happened because of it, and what you changed once something turned out wrong. (opcional)
 
@@ -46,7 +46,7 @@ Fuente: `Woof/Woof-WebApp/docs/tecnico/orquestacion.md` (FLU-6: React Compiler r
 ## Quedó para Leandro
 
 - "What work would you turn down?" (opcional): vacía, depende de él.
-- "How was this application prepared?" (opcional): sin marcar. Lo honesto es "filled with help from AI".
+- "How was this application prepared?": marcado "I filled it in with help from an AI assistant" (lo pidió Leandro).
 - reCAPTCHA y envío.
 - No hay campo de salario. Referencia de la tanda:  USD 6.500/mes (para confirmar).
 
